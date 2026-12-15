@@ -1,0 +1,160 @@
+.wrap {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-radius: 20px;
+  border: 1px solid #e3e6ee;
+  background: #fff;
+  box-shadow: 0 16px 40px rgb(20 30 60 / 8%);
+}
+
+.step {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #5b6bff;
+}
+
+.subtle {
+  color: #5b6478;
+  font-size: 0.92rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 480px);
+  gap: 1rem;
+  align-items: start;
+}
+
+.card {
+  padding: 1rem;
+  border-radius: 14px;
+  background: #f4f6ff;
+  border: 1px solid #dfe4ff;
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.card dt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6b7390;
+  margin-top: 0.5rem;
+}
+
+.card dd {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.form {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.form fieldset {
+  display: grid;
+  gap: 0.5rem;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.form label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.form fieldset:disabled {
+  opacity: 0.5;
+}
+
+.form input:not([type="checkbox"]),
+.form select {
+  width: 100%;
+  min-width: 0;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #cfd5e4;
+  border-radius: 10px;
+  background: #fff;
+  font: inherit;
+}
+
+.form input:focus-visible,
+.form select:focus-visible {
+  outline: 2px solid #5b6bff;
+  outline-offset: 1px;
+}
+
+.emailRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 0.8fr);
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.error {
+  color: #c62828;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.twoCol {  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.threeCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.3fr;
+  gap: 0.5rem;
+}
+
+.form .checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.92rem;
+  font-weight: 400;
+}
+
+.checkbox input {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.submit {
+  justify-self: start;
+  padding: 0.7rem 1.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: #5b6bff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit:disabled {
+  background: #c4c9e4;
+  cursor: not-allowed;
+}
+
+@media (max-width: 720px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .twoCol,
+  .threeCol {
+    grid-template-columns: 1fr;
+  }
+}

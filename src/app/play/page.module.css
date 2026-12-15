@@ -1,0 +1,18 @@
+.page {
+  min-height: 100vh;
+  padding: 1.2rem;
+  display: grid;
+  gap: 1rem;
+  background: linear-gradient(140deg, #fff7da, #f6f6ff);
+}
+
+.header {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.error {
+  color: #b30000;
+}

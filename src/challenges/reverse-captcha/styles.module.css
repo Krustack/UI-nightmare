@@ -1,0 +1,119 @@
+.wrap {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-radius: 20px;
+  border: 1px solid #e3e6ee;
+  background: #fff;
+  box-shadow: 0 16px 40px rgb(20 30 60 / 8%);
+}
+
+.step {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #5b6bff;
+}
+
+.subtle {
+  color: #5b6478;
+  font-size: 0.92rem;
+}
+
+.box {
+  display: grid;
+  gap: 0.8rem;
+  max-width: 380px;
+  padding: 1rem;
+  border-radius: 16px;
+  border: 1px solid #dfe3f0;
+  background: #f8f9fe;
+}
+
+.instruction {
+  padding: 0.7rem 0.9rem;
+  border-radius: 10px;
+  background: #5b6bff;
+  color: #fff;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.tile {
+  display: grid;
+  place-items: center;
+  gap: 0.15rem;
+  aspect-ratio: 1;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgb(20 30 60 / 10%);
+  cursor: pointer;
+}
+
+.tile span {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.tile small {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1d2240;
+}
+
+.active {
+  border-color: #5b6bff;
+  background: #eef0ff;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dots {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.dots i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #cfd5ee;
+}
+
+.dots i.dotOn {
+  background: #5b6bff;
+}
+
+.primary {
+  padding: 0.6rem 1.5rem;
+  border: 0;
+  border-radius: 999px;
+  background: #5b6bff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary:disabled,
+.tile:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #c62828;
+  font-size: 0.88rem;
+  font-weight: 600;
+}

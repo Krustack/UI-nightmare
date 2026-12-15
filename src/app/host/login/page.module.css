@@ -1,0 +1,33 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top left, #bfe7ff, #f9f7ef 55%, #ffe5d3);
+}
+
+.card {
+  width: min(420px, 94vw);
+  background: #fff;
+  border: 2px solid #141414;
+  border-radius: 12px;
+  box-shadow: 8px 8px 0 #141414;
+  padding: 1.3rem;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.card input,
+.card button {
+  border: 1px solid #222;
+  border-radius: 8px;
+  padding: 0.65rem;
+}
+
+.card button {
+  background: #101010;
+  color: #fff;
+}
+
+.error {
+  color: #9f0000;
+}

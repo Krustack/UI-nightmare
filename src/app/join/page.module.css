@@ -1,0 +1,43 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top right, #ffd77c, #f5f5ef 45%, #dfe8ff);
+}
+
+.card {
+  width: min(460px, 94vw);
+  background: #ffffff;
+  border: 2px solid #101010;
+  border-radius: 14px;
+  box-shadow: 8px 8px 0 #101010;
+  padding: 1.5rem;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.card label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+}
+
+.card input {
+  border: 1px solid #202020;
+  border-radius: 8px;
+  padding: 0.65rem;
+}
+
+.card button {
+  border: 0;
+  border-radius: 10px;
+  background: #f44f2d;
+  color: white;
+  padding: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.error {
+  color: #b30000;
+}

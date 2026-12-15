@@ -1,0 +1,146 @@
+.wrap {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-radius: 20px;
+  border: 1px solid #e3e6ee;
+  background: #fff;
+  box-shadow: 0 16px 40px rgb(20 30 60 / 8%);
+}
+
+.step {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #5b6bff;
+}
+
+.subtle {
+  color: #5b6478;
+  font-size: 0.92rem;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+  max-width: 460px;
+}
+
+.card {
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  background: #f4f6ff;
+  border: 1px solid #dfe4ff;
+}
+
+.card h3 {
+  font-size: 0.95rem;
+  margin-bottom: 0.4rem;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.92rem;
+}
+
+.sliderRow {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.stepper input {
+  flex: 1;
+  min-width: 0;
+}
+
+.stepper button {
+  width: 2.2rem;
+  height: 2.2rem;
+  border: 1px solid #cfd5e4;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.stepper output {
+  min-width: 2.2rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.toggles {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.92rem;
+}
+
+.toggle input {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.codeBox {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.code {
+  display: block;
+  padding: 0.7rem;
+  border-radius: 10px;
+  background: #1d2240;
+  color: #fff;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 1.4rem;
+  letter-spacing: 0.25em;
+  text-align: center;
+  user-select: none;
+}
+
+.codeBox input {
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #cfd5e4;
+  border-radius: 10px;
+  font: inherit;
+  letter-spacing: 0.1em;
+}
+
+.codeBox input:focus-visible {
+  outline: 2px solid #5b6bff;
+  outline-offset: 1px;
+}
+
+.submit {
+  justify-self: start;
+  padding: 0.7rem 1.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: #5b6bff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit:disabled {
+  background: #c4c9e4;
+  cursor: not-allowed;
+}
